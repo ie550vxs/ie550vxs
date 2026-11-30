@@ -13,10 +13,10 @@
 </defs>
 <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
 <circle cx="1020" cy="120" r="110" fill="#00e5ff" opacity=".12">
-<animate attributeName="r" values="80;130;80" dur="5s" repeatCount="indefinite"/>
+<animate attributeName="r" values="80;130;80" dur="10s" repeatCount="indefinite"/>
 </circle>
 <text x="70" y="95" font-family="Arial,sans-serif" font-size="22" fill="#8ea5ff" letter-spacing="5">WELCOME // ВІТАЮ</text>
-<text x="70" y="170" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="white">I'm glib.</text>
+<text x="70" y="170" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="white">I'm ie550vxs.</text>
 <text x="75" y="215" font-family="Arial,sans-serif" font-size="26" fill="#c7d2fe">Developer from Ukraine </text>
 <rect x="75" y="245" width="400" height="4" rx="2" fill="url(#neon)">
 <animate attributeName="width" values="80;400;220;400" dur="9s" repeatCount="indefinite"/>
