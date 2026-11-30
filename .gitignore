@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+=======
+.env
+__pycache__/
+*.pyc
+logs/*.log
+>>>>>>> 4d9b249 (Initial commit.)
