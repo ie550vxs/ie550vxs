@@ -1,7 +1,7 @@
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=zxjljgugvj&style=for-the-badge&color=blueviolet)
-![GitHub followers](https://img.shields.io/github/followers/zxjljgugvj?style=for-the-badge&logo=github)
+![Profile views](https://komarev.com/ghpvc/?username=ie550vxs&style=for-the-badge&color=blueviolet)
+![GitHub followers](https://img.shields.io/github/followers/ie550vxs?style=for-the-badge&logo=github)
 
 ![Discord](https://discord.gg/PesawAs6ew)
 
@@ -31,26 +31,22 @@
 
 ## 🚀 My Projects | Мої проєкти
 
-- 🖥️ [PC Info](https://github.com/zxjljgugvj/Pc-info)
-- ⚙️ [RAM and CPU Optimizer](https://github.com/zxjljgugvj/optimizator-ram-and-cpu)
-- 🎮 [Minecraft Optimizer](https://github.com/zxjljgugvj/optimizator_minecraft)
-- 📡 [UDP Transfer](https://github.com/zxjljgugvj/UDP-Transfer)
+- 🖥️ [PC Info](https://github.com/ie550vxs/Pc-info)
+- ⚙️ [RAM and CPU Optimizer](https://github.com/ie550vxs/optimizator-ram-and-cpu)
+- 🎮 [Minecraft Optimizer](https://github.com/ie550vxs/optimizator_minecraft)
+- 📡 [UDP Transfer](https://github.com/ie550vxs/UDP-Transfer)
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zxjljgugvj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ie550vxs&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxjljgugvj&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ie550vxs&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=zxjljgugvj&theme=tokyonight&hide_border=true" alt="Contribution streak">
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=ie550vxs&theme=tokyonight&hide_border=true" alt="Contribution streak">
 
 </div>
-
-## 🐍 Contribution Snake
-
-![Contribution snake](https://raw.githubusercontent.com/zxjljgugvj/zxjljgugvj/output/github-contribution-grid-snake-dark.svg)
 
 ## 🎯 My Goals | Мої цілі
 
@@ -62,7 +58,7 @@
 
 ## Find Me on GitHub
 
-**[github.com/zxjljgugvj](https://github.com/zxjljgugvj)**
+**[github.com/zxjljgugvj](https://github.com/ie550vxs)**
 
 <div align="center">
 
