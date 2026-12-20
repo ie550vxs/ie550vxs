@@ -1,71 +1,104 @@
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=zxjljgugvj&style=for-the-badge&color=blueviolet)
-![GitHub followers](https://img.shields.io/github/followers/zxjljgugvj?style=for-the-badge&logo=github)
+<img src="assets/banner.svg" width="100%" alt="Hlib (ie550vxs) — Developer Banner">
 
-![Discord](https://discord.gg/PesawAs6ew)
+<br/>
 
-
-<img src="assets/banner.svg" width="100%" alt="Animated developer banner">
+[![Profile Views](https://komarev.com)](https://github.com/ie550vxs)
+[![GitHub Followers](https://shields.io)](https://github.com)
+[![Discord](https://shields.io)](https://discord.gg)
 
 </div>
 
 ---
 
-## About Me | Про мене
+### 👨‍💻 About Me | Про мене
 
-- 💻 Developer from Ukraine.
-- 🛠️ I enjoy creating utilities, automation tools, bots, and game-related projects.
-- 🚀 Learning and experimenting with Python, PowerShell, C#, Java, and Git.
-- 🇺🇦 Створюю утиліти, автоматизацію та програмні проєкти.
-- 🧠 Вивчаю нові технології та вдосконалюю свої навички.
+> *"There is no impossible, there is unwritten code."*  
+> *Немає нічого неможливого — є лише ще не написаний код.*
 
-## 🧰 Tech Stack
+- 🇺🇦 **Developer from Ukraine** — створюю системні утиліти, ботів, засоби автоматизації та ігрові інструменти.
+- ⚡ **Performance-oriented** — захоплююся оптимізацією продуктивності Windows, ресурсів ПК та ігрових клієнтів.
+- 🛠️ **Tech Explorer** — активно працюю з **Python**, **PowerShell**, **C#**, **Java** та розвиваю власні open-source проєкти.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+---
 
-## 🚀 My Projects | Мої проєкти
-
-- 🖥️ [PC Info](https://github.com/zxjljgugvj/Pc-info)
-- ⚙️ [RAM and CPU Optimizer](https://github.com/zxjljgugvj/optimizator-ram-and-cpu)
-- 🎮 [Minecraft Optimizer](https://github.com/zxjljgugvj/optimizator_minecraft)
-- 📡 [UDP Transfer](https://github.com/zxjljgugvj/UDP-Transfer)
-
-## 📊 GitHub Statistics
+### 🧰 Tech Stack & Tools
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zxjljgugvj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxjljgugvj&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=zxjljgugvj&theme=tokyonight&hide_border=true" alt="Contribution streak">
+![Python](https://shields.io)
+![PowerShell](https://shields.io)
+![C#](https://shields.io)
+![Java](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Windows](https://shields.io)
+![Discord](https://shields.io)
 
 </div>
 
-## 🐍 Contribution Snake
+---
 
-![Contribution snake](https://raw.githubusercontent.com/zxjljgugvj/zxjljgugvj/output/github-contribution-grid-snake-dark.svg)
+### 🚀 Featured Projects | Мої проєкти
 
-## 🎯 My Goals | Мої цілі
+| Проєкт | Опис | Стек |
+| :--- | :--- | :--- |
+| 🖥️ **[PC Info](https://github.com)** | Швидка діагностика та виведення детальної інформації про залізо й систему | `Python` / `System` |
+| ⚙️ **[RAM & CPU Optimizer](https://github.com)** | Утиліта для оптимізації пам'яті та процесора під високим навантаженням | `Python` / `PowerShell` |
+| 🎮 **[Minecraft Optimizer](https://github.com)** | Набір твіків та інструментів для підвищення FPS і стабільності гри | `Java` / `Optimization` |
+| 📡 **[UDP Transfer](https://github.com)** | Легкий та швидкий інструмент передачі даних по протоколу UDP | `Python` / `Networking` |
+| 🤖 **[server HELPER](https://github.com)** | Автоматизація, управління та корисні модулі для Discord-сервера | `Python` / `Discord API` |
 
-- [ ] Build useful software.
-- [ ] Improve my programming skills.
-- [ ] Make my projects easier to use.
-- [ ] Створювати корисні програми.
-- [ ] Розвиватися як розробник.
+---
 
-## Find Me on GitHub
-
-**[github.com/zxjljgugvj](https://github.com/zxjljgugvj)**
+### 📊 GitHub Analytics
 
 <div align="center">
 
-### Thanks for visiting! Дякую за візит!
+<img height="175" src="https://vercel.app" alt="GitHub Stats" />
+<img height="175" src="https://vercel.app" alt="Top Languages" />
+
+<br/>
+
+<img width="92%" src="https://herokuapp.com" alt="GitHub Streak" />
+
+</div>
+
+---
+
+### 🐍 Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="github-snake" src="https://githubusercontent.com" width="95%" />
+</picture>
+
+</div>
+
+---
+
+### 🎯 Current Focus | Поточні цілі
+
+- [x] Створити корисні утиліти для оптимізації ПК та ігор
+- [ ] Розвивати екосистему Discord-ботів та інструментів автоматизації
+- [ ] Поглиблювати знання в системному програмуванні (`C#`, `PowerShell`, `Python`)
+- [ ] Робити open-source проєкти ще зручнішими для користувачів
+
+---
+
+<div align="center">
+
+### 🤝 Connect & Support
+
+[![GitHub](https://shields.io)](https://github.com/ie550vxs)
+[![Discord](https://shields.io)](https://discord.gg)
+
+<br/>
+
+**Thanks for stopping by! • Дякую, що завітали на профіль!** ✨
 
 </div>
